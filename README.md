@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Computer Science & Engineering Undergraduate · Aspiring AI/ML Engineer</strong>
+  <strong>Computer Science & Engineering Undergraduate · Software Development · Applied AI/ML</strong>
 </p>
 
 <p align="center">
@@ -28,12 +28,20 @@ I'm a B.Tech Computer Science & Engineering student at the Institute of Engineer
 - 🛠️ **Approach:** Building, testing, documenting, and improving end-to-end projects
 - 🤝 **Open to:** Relevant internships, technical collaboration, and open-source contributions
 
+## Areas of technical interest
+
+- **Software development:** Web applications, backend systems, and practical software engineering
+- **AI and intelligent systems:** Machine learning, deep learning, and neural networks
+- **Computer vision:** Medical imaging, image processing, and explainable AI
+- **Core computer science:** Algorithms, problem solving, and technical research
+
 ## Technical toolkit
 
 **Programming languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -43,6 +51,8 @@ I'm a B.Tech Computer Science & Engineering student at the Institute of Engineer
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-0EA5E9?style=flat-square)
 ![Neural Networks](https://img.shields.io/badge/Neural_Networks-6366F1?style=flat-square)
+![Medical Imaging](https://img.shields.io/badge/Medical_Imaging-0F766E?style=flat-square)
+![Image Processing](https://img.shields.io/badge/Image_Processing-0D9488?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -61,7 +71,16 @@ I'm a B.Tech Computer Science & Engineering student at the Institute of Engineer
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Core CS & professional skills**
+
+![Algorithms](https://img.shields.io/badge/Algorithms-334155?style=flat-square)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-334155?style=flat-square)
+![Research Skills](https://img.shields.io/badge/Research_Skills-334155?style=flat-square)
+![Team Leadership](https://img.shields.io/badge/Team_Leadership-334155?style=flat-square)
+![Real-time Rendering](https://img.shields.io/badge/Real--time_Rendering-334155?style=flat-square)
 
 ---
 
