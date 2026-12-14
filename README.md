@@ -61,6 +61,8 @@ A local Streamlit research and demonstration application for diabetic-retinopath
 
 **Technologies:** Python · PyTorch · Streamlit · OpenCV
 
+**Live Demo:** [Open DR Screening System](https://dr-screening-system-joy.streamlit.app/)
+
 > Research and educational use only. Not a clinically validated medical device.
 
 ### 2. [NeuroScan AI](https://github.com/joyghatak/Neuroscan-AI)
@@ -68,6 +70,8 @@ A local Streamlit research and demonstration application for diabetic-retinopath
 An explainable brain MRI research application combining brain-region preprocessing, Attention U-Net segmentation, EfficientNet-B0 classification, MC Dropout, test-time augmentation, Grad-CAM visualisation, and PDF report generation.
 
 **Technologies:** Python · PyTorch · Streamlit · OpenCV · ReportLab
+
+**Live Demo:** [Open NeuroScan AI](https://neuroscan-ai-joy.streamlit.app/)
 
 [Read the project documentation](https://github.com/joyghatak/Neuroscan-AI#readme)
 
@@ -79,13 +83,17 @@ A PHP-based inventory management web application with product, supplier, and cus
 
 **Technologies:** PHP · MySQL/MariaDB · HTML · CSS · Docker
 
-[Live application](https://inventor-system.onrender.com)
+**Live Demo:** [Open Cloud Inventory Management System](https://inventor-system.onrender.com)
+
+[Project documentation](https://github.com/joyghatak/inventor_system#readme)
 
 ### 4. [Health-Bandhu](https://github.com/joyghatak/Health-Bandhu)
 
 An AI-assisted symptom-screening research prototype. Its documented workflow combines emergency red-flag screening, a deep neural network, Bernoulli Naive Bayes, explainable symptom attribution, rule-based cross-checking, confidence grouping, and PDF/JSON reporting.
 
 **Technologies:** Python · Deep Learning · Naive Bayes · Streamlit
+
+**Live Demo:** [Open Health-Bandhu](https://health-bandhu-joy.streamlit.app/)
 
 > Educational and research prototype; not a medical diagnosis or substitute for professional care.
 
@@ -95,11 +103,15 @@ A Streamlit-based movie ticket booking application with a movie catalogue, dynam
 
 **Technologies:** Python · Streamlit · SQLite · REST APIs
 
+**Live Demo:** [Open MovieLoop](https://movieloop-joy.streamlit.app/)
+
 ### 6. [AgriFusion Sentinel](https://github.com/joyghatak/AgriFusion)
 
 An edge-oriented and explainable crop-disease decision-support prototype. Its documented features include calibrated image classification, Grad-CAM visualisation, batch field-image triage, ablation and benchmark views, and dataset leakage auditing.
 
 **Technologies:** Python · PyTorch · MobileNetV3-Large · Streamlit · ONNX
+
+**Live Demo:** No AgriFusion deployment URL is listed in the portfolio repository at the time of this update.
 
 > Decision-support research prototype. It does not replace assessment by agricultural experts or laboratory confirmation.
 
