@@ -83,6 +83,23 @@ I'm a B.Tech Computer Science & Engineering student at the Institute of Engineer
 ![Team Leadership](https://img.shields.io/badge/Team_Leadership-334155?style=flat-square)
 ![Real-time Rendering](https://img.shields.io/badge/Real--time_Rendering-334155?style=flat-square)
 
+## NeetCode problem-solving progress
+
+<p align="center">
+  <a href="https://neetcode.io/profile/github">
+    <img
+      src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjoyghatak%2Fneetcode-submissions%2Fmain%2Fstats.json"
+      alt="NeetCode problem count, updated automatically from synced submissions">
+  </a>
+  <a href="https://github.com/joyghatak/neetcode-submissions">
+    <img
+      src="https://img.shields.io/badge/View-My%20Solutions-181717?logo=github&logoColor=white"
+      alt="View NeetCode solutions repository">
+  </a>
+</p>
+
+<sub>The count tracks unique problem folders in the NeetCode-synced repository. It refreshes automatically whenever NeetCode publishes a submission to GitHub. Set NeetCode GitHub Sync to **Accepted only** for this number to represent solved problems rather than all submitted attempts.</sub>
+
 ---
 
 ## Featured projects
