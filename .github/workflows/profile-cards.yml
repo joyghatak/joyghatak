@@ -1,0 +1,33 @@
+name: Refresh GitHub profile cards
+
+on:
+  schedule:
+    - cron: "23 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Generate profile activity cards
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate activity and statistics SVGs
+        uses: seijikohara/profile-cards-action@b1c522a0cd5e3093d01a94c8a6c551cb59aeb323
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: joyghatak
+          cards: overview,momentum,contributions,composition,languages
+          output-dir: assets/profile-cards
+          themes: light,dark
+          palette: blue
+          commit: true
+          commit-message: "chore(profile): refresh GitHub activity graphs [skip ci]"
