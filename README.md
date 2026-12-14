@@ -1,6 +1,9 @@
 <!-- Profile banner -->
 <p align="center">
-  <img src="assets/github-profile-banner.svg" alt="Joy Ghatak — Computer Science and AI/ML" width="100%">
+  <img
+    src="assets/joy_ghatak_github_banner_1200x400_streamlit_ml_dl_nn.png"
+    alt="Joy Ghatak — Computer Science and Engineering Student"
+    width="100%">
 </p>
 
 <p align="center">
