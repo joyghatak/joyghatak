@@ -141,6 +141,21 @@ An edge-oriented and explainable crop-disease decision-support prototype featuri
 
 ---
 
+## GitHub activity & statistics
+
+<p align="center">
+  <a href="https://gitshine.com/stats/joyghatak">
+    <img
+      src="https://gitshine.com/card/joyghatak?theme=night"
+      alt="Joy Ghatak's GitHub contributions, activity trend, streak, repository stars, and top languages"
+      width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Live summary generated from publicly visible GitHub activity. Numbers and contribution trends update as GitHub activity changes.</sub>
+</p>
+
 ## How I work
 
 I value clear and maintainable code, experiments that can be inspected, honest reporting of results and limitations, useful documentation, and practical user experience. I enjoy learning by implementing, testing, and iterating on real projects.
