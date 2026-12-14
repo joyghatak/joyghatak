@@ -51,6 +51,7 @@ I'm a B.Tech Computer Science & Engineering student at the Institute of Engineer
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle Database 10g](https://img.shields.io/badge/Oracle_Database_10g-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 **Frameworks, platforms & developer tools**
