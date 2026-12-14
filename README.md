@@ -2,7 +2,7 @@
 
 **Computer Science & Engineering Undergraduate | Aspiring AI/ML Engineer**
 
-B.Tech CSE student at the Institute of Engineering & Management, Kolkata (UEM), graduating in 2028. I build practical software and machine-learning projects, with a growing focus on computer vision, explainable AI, and applied deep learning.
+B.Tech CSE student at the Institute of Engineering & Management, Kolkata (UEM), graduating in 2028. I build practical software and machine-learning projects, with a growing focus on computer vision, explainable AI, applied deep learning, and full-stack development.
 
 [Portfolio](https://joyghatak.github.io/JOY-GHATAK-PORTFOLIO/) · [LinkedIn](https://www.linkedin.com/in/joy-ghatak-85b96a32a) · [GitHub](https://github.com/joyghatak)
 
@@ -32,6 +32,7 @@ B.Tech CSE student at the Institute of Engineering & Management, Kolkata (UEM), 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 **AI / Machine Learning**
 
@@ -45,60 +46,62 @@ B.Tech CSE student at the Institute of Engineering & Management, Kolkata (UEM), 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-The projects below follow the showcase order used for my GitHub profile repositories.
+These six projects match the repositories currently pinned on my GitHub profile, in the same order.
 
-### 1. [NeuroScan AI v3.0](https://github.com/joyghatak/Neuroscan-AI)
+### 1. [AI Diabetic Retinopathy Screening System](https://github.com/joyghatak/DR_SCREENING_SYSTEM)
 
-An explainable brain MRI research and demonstration application combining brain-region preprocessing, Attention U-Net segmentation, EfficientNet-B0 classification, MC Dropout, test-time augmentation, Grad-CAM visualisation, and PDF report generation.
+A local Streamlit research and demonstration application for diabetic-retinopathy image grading, image-quality assessment, lesion and vessel segmentation, anatomical landmark localisation, and explainability. The repository documents multiple model checkpoints and an automated validation suite.
+
+**Technologies:** Python · PyTorch · Streamlit · OpenCV
+
+> Research and educational use only. Not a clinically validated medical device.
+
+### 2. [NeuroScan AI v3.0](https://github.com/joyghatak/Neuroscan-AI)
+
+An explainable brain MRI research application combining brain-region preprocessing, Attention U-Net segmentation, EfficientNet-B0 classification, MC Dropout, test-time augmentation, Grad-CAM visualisation, and PDF report generation.
 
 **Technologies:** Python · PyTorch · Streamlit · OpenCV · ReportLab
 
-[Project README](https://github.com/joyghatak/Neuroscan-AI#readme)
+[Read the project documentation](https://github.com/joyghatak/Neuroscan-AI#readme)
 
-> Experimental research software only — not a medical diagnostic tool.
+> Experimental research software only — not for clinical decision-making.
 
-### 2. [AI Diabetic Retinopathy Screening System](https://github.com/joyghatak/DR_SCREENING_SYSTEM)
+### 3. [Cloud-Based Inventory Management System](https://github.com/joyghatak/inventor_system)
 
-A Streamlit research application exploring diabetic-retinopathy image grading, image-quality assessment, lesion and vessel segmentation, anatomical landmark localisation, and explainability.
+A PHP-based inventory management web application with product, supplier, and customer management; purchase and sales transactions; stock tracking; dashboard summaries; and inventory reports. The repository documents MySQL/MariaDB support, PDO prepared statements, and Docker-based cloud deployment.
 
-**Focus:** Computer vision · Deep learning · Model evaluation
+**Technologies:** PHP · MySQL/MariaDB · HTML · CSS · Docker
 
-> Research/educational software; not a substitute for clinical assessment.
-
-### 3. [AI Phishing Detector Pro](https://github.com/joyghatak/phishing-detector-pro)
-
-A URL inspection prototype combining threat-list checks, handcrafted URL features, a Random Forest classifier, and heuristic rules.
-
-**Focus:** Cybersecurity · Feature engineering · Classification
-
-> A risk-screening aid, not a guarantee that a URL is safe.
+[Live application](https://inventor-system.onrender.com)
 
 ### 4. [Health-Bandhu](https://github.com/joyghatak/Health-Bandhu)
 
-An AI-assisted symptom-screening prototype with red-flag checks, machine-learning ranking, explainability, rule-based cross-checking, and report generation.
+An AI-assisted symptom-screening research prototype. Its documented workflow combines emergency red-flag screening, a deep neural network, Bernoulli Naive Bayes, explainable symptom attribution, rule-based cross-checking, confidence grouping, and PDF/JSON reporting.
 
-**Focus:** Applied ML · Explainability · Full-stack prototyping
+**Technologies:** Python · Deep Learning · Naive Bayes · Streamlit
 
-> Educational and research prototype; not a medical diagnosis.
+> Educational and research prototype; not a medical diagnosis or substitute for professional care.
 
-### 5. [Fast Results](https://github.com/joyghatak/Fast-Results)
+### 5. [MovieLoop — Movie Ticket Booking](https://github.com/joyghatak/-MovieLoop--Movie-Ticket-Booking)
 
-An examination-evaluation application with a separate Node.js/Express backend and MongoDB persistence.
+A Streamlit-based movie ticket booking application with a movie catalogue, dynamic showtimes, interactive seat selection, booking and cancellation flows, payment simulation, and PDF ticket generation. The repository documents SQLite persistence and REST API-based movie importing.
 
-**Focus:** Web development · Node.js · MongoDB
+**Technologies:** Python · Streamlit · SQLite · REST APIs
 
-> The current backend uses a keyword-matching scoring prototype, not semantic AI grading.
+### 6. [AgriFusion Sentinel](https://github.com/joyghatak/AgriFusion)
 
-### 6. [MovieLoop](https://github.com/joyghatak/-MovieLoop--Movie-Ticket-Booking)
+An edge-oriented and explainable crop-disease decision-support prototype. Its documented features include calibrated image classification, Grad-CAM visualisation, batch field-image triage, ablation and benchmark views, and dataset leakage auditing.
 
-A movie-ticket booking application prototype with catalogue browsing, seat selection, booking flows, and PDF ticket generation.
+**Technologies:** Python · PyTorch · MobileNetV3-Large · Streamlit · ONNX
 
-**Focus:** Application development · Databases · User experience
+> Decision-support research prototype. It does not replace assessment by agricultural experts or laboratory confirmation.
 
 ---
 
