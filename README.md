@@ -111,7 +111,7 @@ An edge-oriented and explainable crop-disease decision-support prototype. Its do
 
 **Technologies:** Python · PyTorch · MobileNetV3-Large · Streamlit · ONNX
 
-**Live Demo:** No AgriFusion deployment URL is listed in the portfolio repository at the time of this update.
+**Live Demo:** [Open AgriFusion Sentinel](https://agrifusion-u6pbebt3rqqf9lpe6d2vds.streamlit.app/)
 
 > Decision-support research prototype. It does not replace assessment by agricultural experts or laboratory confirmation.
 
