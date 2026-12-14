@@ -63,7 +63,7 @@ A local Streamlit research and demonstration application for diabetic-retinopath
 
 > Research and educational use only. Not a clinically validated medical device.
 
-### 2. [NeuroScan AI v3.0](https://github.com/joyghatak/Neuroscan-AI)
+### 2. [NeuroScan AI](https://github.com/joyghatak/Neuroscan-AI)
 
 An explainable brain MRI research application combining brain-region preprocessing, Attention U-Net segmentation, EfficientNet-B0 classification, MC Dropout, test-time augmentation, Grad-CAM visualisation, and PDF report generation.
 
