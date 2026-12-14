@@ -143,18 +143,42 @@ An edge-oriented and explainable crop-disease decision-support prototype featuri
 
 ## GitHub activity & statistics
 
-<p align="center">
-  <a href="https://gitshine.com/stats/joyghatak">
-    <img
-      src="https://gitshine.com/card/joyghatak?theme=night"
-      alt="Joy Ghatak's GitHub contributions, activity trend, streak, repository stars, and top languages"
-      width="100%">
-  </a>
-</p>
+These visualisations are generated from GitHub's contribution and repository data. GitHub Actions refreshes the SVG cards weekly, with a manual refresh option available in the repository's Actions tab.
 
-<p align="center">
-  <sub>Live summary generated from publicly visible GitHub activity. Numbers and contribution trends update as GitHub activity changes.</sub>
-</p>
+### Profile overview
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cards/overview.dark.svg">
+  <img src="assets/profile-cards/overview.light.svg" alt="GitHub profile overview with contributions, stars, followers, pull requests, issues, and repositories" width="100%">
+</picture>
+
+### Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cards/momentum.dark.svg">
+  <img src="assets/profile-cards/momentum.light.svg" alt="Weekly GitHub contribution trend over the past year" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cards/contributions.dark.svg">
+  <img src="assets/profile-cards/contributions.light.svg" alt="GitHub contribution calendar and contribution streaks" width="100%">
+</picture>
+
+### Contribution breakdown
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cards/composition.dark.svg">
+  <img src="assets/profile-cards/composition.light.svg" alt="Yearly breakdown of GitHub commits, pull requests, issues, reviews, and private contributions when available" width="100%">
+</picture>
+
+### Programming language distribution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cards/languages.dark.svg">
+  <img src="assets/profile-cards/languages.light.svg" alt="Programming language distribution across public source repositories" width="100%">
+</picture>
+
+<sub>Cards are generated from data available to the workflow token. Private activity may not be represented in full. Language distribution reflects code in public repositories, not personal proficiency.</sub>
 
 ## How I work
 
